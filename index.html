@@ -2,6 +2,8 @@
 <html lang="en-ZA">
 <head>
 <meta charset="utf-8">
+<!-- Only our own scripts may run. Google Maps is the one outside frame allowed. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; frame-src https://maps.google.com https://www.google.com; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>King Cutter · Haircuts in Molapo, Soweto · 4.6★ from 74 reviews</title>
@@ -81,7 +83,7 @@
           <li>Send it any time, even after hours</li>
         </ul>
       </div>
-      <form id="booking" class="card" novalidate>
+      <form method="dialog" id="booking" class="card" novalidate>
         <label for="b-service">Service</label>
         <select id="b-service" name="service" required></select>
         <div class="two">
